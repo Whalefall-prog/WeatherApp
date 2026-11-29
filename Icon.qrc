@@ -1,0 +1,51 @@
+<RCC>
+    <qresource prefix="/Icon">
+        <file>Icon/Humidity.png</file>
+        <file>Icon/Wind_Power.png</file>
+        <file>Icon/Ultraviolet_Rays.png</file>
+        <file>Icon/Visibility.png</file>
+        <file>Icon/Home.png</file>
+        <file>Icon/Air_Quality.png</file>
+        <file>Icon/Forecast.png</file>
+        <file>Icon/Settings.png</file>
+        <file>Icon/Log.png</file>
+        <file>Icon/AppIcon.png</file>
+    </qresource>
+    <qresource prefix="/WeatherIcon">
+        <file>WeatherIcon/Light_Snow.png</file>
+        <file>WeatherIcon/Blowing_Sand.png</file>
+        <file>WeatherIcon/Cloudy.png</file>
+        <file>WeatherIcon/Cold.png</file>
+        <file>WeatherIcon/Drizzle.png</file>
+        <file>WeatherIcon/Dust.png</file>
+        <file>WeatherIcon/Extreme_Rainfall.png</file>
+        <file>WeatherIcon/Fog.png</file>
+        <file>WeatherIcon/Freezing_Rain.png</file>
+        <file>WeatherIcon/Gloomy.png</file>
+        <file>WeatherIcon/Haze.png</file>
+        <file>WeatherIcon/Heavy_Haze.png</file>
+        <file>WeatherIcon/Heavy_Rain.png</file>
+        <file>WeatherIcon/Heavy_Shower.png</file>
+        <file>WeatherIcon/Heavy_Snow.png</file>
+        <file>WeatherIcon/Heavy_Thunderstorm.png</file>
+        <file>WeatherIcon/Hot.png</file>
+        <file>WeatherIcon/Light_Fog.png</file>
+        <file>WeatherIcon/Light_Rain.png</file>
+        <file>WeatherIcon/Moderate_Haze.png</file>
+        <file>WeatherIcon/Moderate_Rain.png</file>
+        <file>WeatherIcon/Moderate_Snow.png</file>
+        <file>WeatherIcon/Rain_And_Snow.png</file>
+        <file>WeatherIcon/Sandstorm.png</file>
+        <file>WeatherIcon/Severe_Haze.png</file>
+        <file>WeatherIcon/Showers.png</file>
+        <file>WeatherIcon/Snow_Showers.png</file>
+        <file>WeatherIcon/Sunny.png</file>
+        <file>WeatherIcon/Sunny_Partly_Cloudy.png</file>
+        <file>WeatherIcon/Thick_Fog.png</file>
+        <file>WeatherIcon/Thunder_Showers.png</file>
+        <file>WeatherIcon/Thunder_Showers_With_Hail.png</file>
+        <file>WeatherIcon/Torrential_Rain.png</file>
+        <file>WeatherIcon/Unknown.png</file>
+        <file>WeatherIcon/Partly_Cloudy.png</file>
+    </qresource>
+</RCC>
