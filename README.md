@@ -19,7 +19,7 @@ WeatherApp 是一款轻量级、界面友好的 Windows 桌面端天气应用。
 - **打包工具**：`windeployqt`
 
 ## 软件截图 (Screenshots)
-<img width="1318" height="873" alt="首页" src="https://github.com/user-attachments/assets/9093eb3b-7bce-41a9-ac46-6cd36326e44a" />
+<img width="318" height="73" alt="首页" src="https://github.com/user-attachments/assets/9093eb3b-7bce-41a9-ac46-6cd36326e44a" />
 <img width="1318" height="873" alt="7天预报" src="https://github.com/user-attachments/assets/7f122f97-b246-4210-83fb-83964576f3f2" />
 <img width="1318" height="873" alt="空气质量" src="https://github.com/user-attachments/assets/f7635fbb-91d5-438c-8c75-0ac6593562b9" />
 <img width="1318" height="873" alt="设置" src="https://github.com/user-attachments/assets/0d065e00-4e70-439e-b0ce-565c8a8f35fd" />
