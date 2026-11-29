@@ -18,6 +18,13 @@ WeatherApp 是一款轻量级、界面友好的 Windows 桌面端天气应用。
 - **构建工具**：CMake
 - **打包工具**：`windeployqt`
 
+## 软件截图 (Screenshots)
+<img width="1318" height="873" alt="ScreenShot_2026-11-29_211104_967" src="https://github.com/user-attachments/assets/9093eb3b-7bce-41a9-ac46-6cd36326e44a" />
+<img width="1318" height="873" alt="ScreenShot_2026-11-29_211113_880" src="https://github.com/user-attachments/assets/7f122f97-b246-4210-83fb-83964576f3f2" />
+<img width="1318" height="873" alt="ScreenShot_2026-11-29_211119_990" src="https://github.com/user-attachments/assets/f7635fbb-91d5-438c-8c75-0ac6593562b9" />
+<img width="1318" height="873" alt="ScreenShot_2026-11-29_211131_491" src="https://github.com/user-attachments/assets/0d065e00-4e70-439e-b0ce-565c8a8f35fd" />
+<img width="1318" height="873" alt="ScreenShot_2026-11-29_211137_527" src="https://github.com/user-attachments/assets/d94b38ed-b223-41f0-a631-f626f50cedd7" />
+
 ## 快速开始
 
 ### 1. 克隆项目
